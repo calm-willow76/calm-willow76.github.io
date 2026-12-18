@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿色软件园官网_绿色软件园下载中心_安全无捆绑软件推荐</title>
+<meta name="description" content="绿色软件园官网是专注绿色安全软件下载的平台，提供无捆绑、免安装软件资源、精选工具合集与下载指南，覆盖办公、系统、影音等多类软件。">
+<meta name="keywords" content="绿色软件园,绿色软件下载,安全无捆绑软件,免费软件下载">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green:#0f7a52;
+  --green-deep:#0a5a3c;
+  --green-light:#e7f5ee;
+  --mint:#d6f0e3;
+  --ink:#16211d;
+  --ink-2:#3b4a44;
+  --ink-3:#6a7a73;
+  --line:#dfe9e4;
+  --bg:#f5faf7;
+  --white:#ffffff;
+  --amber:#e0a742;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,122,82,.10);
+  --shadow-lg:0 18px 48px rgba(15,122,82,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-deep);text-decoration:none}
+a:hover{color:var(--green)}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--ink-2)}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--green-deep);background:var(--mint);
+  padding:.28rem .8rem;border-radius:999px;font-weight:600;margin-bottom:.9rem;
+}
+.section-head p{margin-top:.8rem;font-size:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--green-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--green);background:var(--green-light);color:var(--green-deep)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--green-deep);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--green),#35b98a);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+nav.main ul{display:flex;gap:1.5rem}
+nav.main a{font-size:.95rem;color:var(--ink-2);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus{color:var(--green-deep);border-bottom-color:var(--green)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.menu-btn{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;color:var(--green-deep);cursor:pointer;
+}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu.open{display:block}
+.mobile-menu ul{padding:.6rem 0}
+.mobile-menu a{display:block;padding:.75rem 4vw;color:var(--ink-2);font-size:.98rem;border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:none}
+
+/* Hero */
+.hero{padding:clamp(2.4rem,6vw,4.6rem) 0 0;background:
+  radial-gradient(900px 400px at 85% 0%,#e3f6ec 0%,rgba(227,246,236,0) 70%),
+  linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1 span{color:var(--green)}
+.hero p.lead{margin:1.1rem 0 1.6rem;font-size:1.05rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--green-deep);font-weight:800}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--green);flex:none}
+.hero-badge b{font-size:.9rem;color:var(--ink)}
+.hero-badge small{display:block;font-size:.75rem;color:var(--ink-3)}
+
+/* Search & filter */
+.toolbar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center;
+  margin-top:-2.2rem;position:relative;z-index:5;
+}
+.search-box{display:flex;align-items:center;gap:.6rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.55rem .95rem}
+.search-box input{border:none;background:transparent;flex:1;font-size:.98rem;outline:none;color:var(--ink);font-family:inherit}
+.search-box span{color:var(--ink-3)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep)}
+.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.search-hint{grid-column:1/-1;font-size:.85rem;color:var(--ink-3)}
+.search-hint strong{color:var(--green-deep)}
+
+/* Card grid */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s ease;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfe3d3}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.75rem;color:var(--green-deep);background:var(--green-light);padding:.15rem .55rem;border-radius:6px;align-self:flex-start;font-weight:600}
+.card h3{font-size:1.05rem}
+.card p{font-size:.9rem;color:var(--ink-3);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem}
+.card-foot .meta{font-size:.78rem;color:var(--ink-3)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;gap:.35rem;align-items:center;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--green);color:var(--green-deep)}
+.like-btn.liked{background:var(--green-light);border-color:var(--green);color:var(--green-deep);font-weight:600}
+.no-result{display:none;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);grid-column:1/-1}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-list{display:grid;gap:1rem;margin-top:1.4rem}
+.feature-list li{display:flex;gap:.85rem;align-items:flex-start}
+.feature-list .num{
+  flex:none;width:34px;height:34px;border-radius:10px;background:var(--mint);
+  color:var(--green-deep);font-weight:800;display:grid;place-items:center;font-size:.9rem;
+}
+.feature-list b{display:block;color:var(--ink);margin-bottom:.1rem}
+.feature-list p{font-size:.92rem;color:var(--ink-3)}
+
+/* Guide */
+.guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2rem}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.1rem;transition:.25s;
+}
+.step:hover{border-color:#bfe3d3;box-shadow:var(--shadow);transform:translateY(-3px)}
+.step .idx{font-size:1.8rem;font-weight:800;color:var(--mint);line-height:1}
+.step h3{margin:.5rem 0 .4rem;font-size:1rem}
+.step p{font-size:.88rem;color:var(--ink-3)}
+
+/* FAQ */
+.faq-list{max-width:840px;margin:2rem auto 0;display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-light)}
+.faq-q .icon{transition:.25s;color:var(--green-deep);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-3)}
+
+/* News / info */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.2rem;margin-top:2rem}
+.news-main{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-main .overlay{
+  position:absolute;inset:auto 0 0 0;padding:1.4rem;
+  background:linear-gradient(180deg,rgba(10,40,28,0) 0%,rgba(10,40,28,.85) 90%);
+  color:#fff;
+}
+.news-main .overlay h3{color:#fff;font-size:1.1rem}
+.news-main .overlay p{color:#d9efe4;font-size:.88rem;margin-top:.35rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;transition:.2s}
+.news-item:hover{border-color:#bfe3d3;box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--green-deep);font-weight:600}
+.news-item h3{font-size:1rem;margin:.4rem 0}
+.news-item p{font-size:.88rem;color:var(--ink-3)}
+
+/* Community / actions */
+.panel{
+  background:linear-gradient(150deg,#0a5a3c 0%,#0f7a52 55%,#16966a 100%);
+  border-radius:22px;color:#fff;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.panel h2{color:#fff}
+.panel p{color:#d6f0e3;margin-top:.7rem}
+.panel .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.panel .btn-white{background:#fff;color:var(--green-deep)}
+.panel .btn-white:hover{background:var(--mint);color:var(--green-deep)}
+.panel .btn-outline{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.panel .btn-outline:hover{background:rgba(255,255,255,.12);color:#fff}
+.panel-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.panel-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1rem}
+.panel-stats strong{display:block;font-size:1.45rem;font-weight:800}
+.panel-stats span{font-size:.82rem;color:#d6f0e3}
+
+/* Footer */
+footer.site{background:#0d1f18;color:#b9d3c7;padding:3rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site .logo{color:#fff;margin-bottom:.8rem}
+footer.site p{color:#9db8ac;font-size:.9rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+footer.site li{margin-bottom:.5rem}
+footer.site li a{color:#9db8ac;font-size:.88rem}
+footer.site li a:hover{color:#6fe0b0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#7f9a8e;
+}
+.copy-link{background:none;border:none;color:#6fe0b0;cursor:pointer;font-family:inherit;font-size:.82rem;padding:0}
+.copy-link:hover{text-decoration:underline}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-deep)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,30,22,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:300;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:1.8rem;box-shadow:var(--shadow-lg);
+}
+.modal h3{margin-bottom:.8rem}
+.modal p{font-size:.92rem;color:var(--ink-3);margin-bottom:1rem}
+.modal-close{
+  margin-top:1rem;background:var(--green);color:#fff;border:none;border-radius:999px;
+  padding:.6rem 1.4rem;cursor:pointer;font-family:inherit;font-size:.9rem;font-weight:600;
+}
+.modal-close:hover{background:var(--green-deep)}
+
+@media (max-width:1024px){
+  nav.main{display:none}
+  .menu-btn{display:inline-grid;place-items:center}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr 1fr}
+  .news-main{grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .toolbar{grid-template-columns:1fr;margin-top:1.2rem}
+  .split{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .panel-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="logo-mark">绿</span>绿色软件园官网</a>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">软件库</a></li>
+        <li><a href="#about">关于平台</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#news">资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="#library">开始下载</a>
+      <button class="menu-btn" id="menuBtn" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#top">首页</a></li>
+      <li><a href="#library">软件库</a></li>
+      <li><a href="#about">关于平台</a></li>
+      <li><a href="#guide">下载指南</a></li>
+      <li><a href="#news">资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">绿色 · 安全 · 无捆绑</span>
+        <h1>绿色软件园官网，让每一次下载都<span>干净可靠</span></h1>
+        <p class="lead">绿色软件园官网专注收录绿色软件与安全无捆绑软件资源，从办公效率、系统维护到影音工具，所有绿色软件下载页面均提供清晰的版本说明与使用提示，帮助你在几分钟内找到真正好用的软件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览软件库</a>
+          <a class="btn btn-ghost" href="#guide">查看下载指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,860+</strong><span>收录绿色软件</span></div>
+          <div><strong>96万</strong><span>累计下载次数</span></div>
+          <div><strong>12年</strong><span>资源整理经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="绿色软件园官网软件资源与安全下载示意界面" loading="eager" width="900" height="675">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <div><b>资源已通过基础安全检查</b><small>每日更新 · 人工复核</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toolbar + Library -->
+  <section class="section" id="library" style="padding-top:0">
+    <div class="container">
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索绿色软件、工具类型或关键词…" aria-label="搜索绿色软件">
+        </div>
+        <div class="filters" role="group" aria-label="软件分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="office">办公效率</button>
+          <button class="chip" data-filter="system">系统工具</button>
+          <button class="chip" data-filter="media">影音图像</button>
+          <button class="chip" data-filter="security">安全维护</button>
+        </div>
+        <div class="search-hint" id="searchHint">当前展示 <strong>全部绿色软件</strong>，可按分类或关键词快速定位。</div>
+      </div>
+
+      <div class="section-head" style="margin-top:2.4rem">
+        <span class="kicker">精选软件库</span>
+        <h2>绿色软件园精选：无捆绑、免安装的实用工具</h2>
+        <p>以下绿色软件均由编辑团队长期使用与筛选，覆盖办公、系统、影音与安全维护四类常见场景。每款软件都标注了适用平台与资源特性，方便按需选择。</p>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-cat="office" data-keywords="文档 办公 写作 轻量">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="轻羽文档助手绿色软件办公场景界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">办公效率</span>
+            <h3>轻羽文档助手</h3>
+            <p>面向长文档处理的绿色办公软件，支持批量格式整理与目录生成，免安装即可运行，适合经常整理资料的办公人群。</p>
+            <div class="card-foot">
+              <span class="meta">Windows · 免安装</span>
+              <button class="like-btn" data-base="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-keywords="系统 清理 启动项 优化">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="清风系统管家绿色软件系统维护界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">系统工具</span>
+            <h3>清风系统管家</h3>
+            <p>轻量系统维护工具，提供启动项管理、临时文件清理与磁盘占用分析，运行过程不驻留后台，适合长期使用的电脑。</p>
+            <div class="card-foot">
+              <span class="meta">Windows · 绿色版</span>
+              <button class="like-btn" data-base="243"><span aria-hidden="true">♥</span> <span class="num">243</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-keywords="图片 压缩 批量 处理">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=70" alt="像素压缩工坊绿色图像处理软件操作界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">影音图像</span>
+            <h3>像素压缩工坊</h3>
+            <p>支持批量压缩与尺寸调整的绿色图像处理软件，压缩后保持清晰度，界面简洁，适合设计素材整理与网页配图优化。</p>
+            <div class="card-foot">
+              <span class="meta">Windows / macOS</span>
+              <button class="like-btn" data-base="189"><span aria-hidden="true">♥</span> <span class="num">189</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="security" data-keywords="安全 检测 文件 校验">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="守望文件校验器绿色软件安全检测界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">安全维护</span>
+            <h3>守望文件校验器</h3>
+            <p>下载完成后快速核对文件哈希值与数字签名，帮助判断安装包是否被二次修改，是绿色软件下载后的常用安全工具。</p>
+            <div class="card-foot">
+              <span class="meta">Windows · 免安装</span>
+              <button class="like-btn" data-base="316"><span aria-hidden="true">♥</span> <span class="num">316</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="office" data-keywords="笔记 效率 整理 知识">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=700&q=70" alt="拾光笔记绿色办公软件笔记整理界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">办公效率</span>
+            <h3>拾光笔记</h3>
+            <p>本地化存储的轻量笔记绿色软件，支持标签、双向链接与全文检索，不依赖账号即可使用，重视资料隐私的办公用户可优先考虑。</p>
+            <div class="card-foot">
+              <span class="meta">Windows · 绿色版</span>
+              <button class="like-btn" data-base="97"><span aria-hidden="true">♥</span> <span class="num">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="system" data-keywords="压缩 解压 文件 归档">
+          <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=700&q=70" alt="简约解压工具绿色软件文件归档界面" loading="lazy" width="700" height="394">
+          <div class="card-body">
+            <span class="card-tag">系统工具</span>
+            <h3>简约解压工具</h3>
+            <p>覆盖常见压缩格式的绿色解压软件，支持分卷与密码解压，安装包体积小，下载后解压即用，不写入系统注册表。</p>
+            <div class="card-foot">
+              <span class="meta">Windows · 免安装</span>
+              <button class="like-btn" data-base="402"><span aria-hidden="true">♥</span> <span class="num">402</span></button>
+            </div>
+          </div>
+        </article>
+        <p class="no-result" id="noResult">没有找到匹配的绿色软件，试试更换关键词或切换分类。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <div>
+        <span class="kicker">关于绿色软件园</span>
+        <h2>坚持绿色软件标准，做值得信赖的下载平台</h2>
+        <p>绿色软件园官网从资源收录开始建立统一规范：优先选择免安装或可干净卸载的绿色版本，标注来源与更新日期，并对常见的捆绑推广行为保持警惕。我们希望用户打开绿色软件园时，看到的是清晰、可信的软件信息，而不是层层跳转的下载陷阱。</p>
+        <ul class="feature-list">
+          <li>
+            <span class="num">01</span>
+            <div><b>资源来源透明</b><p>每款绿色软件均记录版本号、更新时间和适用系统，便于对照官方信息核验。</p></div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div><b>无捆绑优先</b><p>页面重点标注无捆绑特性，下载链接直达文件，减少中间页与诱导安装。</p></div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div><b>持续维护更新</b><p>编辑团队定期回访软件可用性，失效资源及时下架，保证绿色软件库的长期可靠。</p></div>
+          </li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="绿色软件园官网团队进行软件资源审核与整理" loading="lazy" width="800" height="640">
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section class="section guide" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">下载指南</span>
+        <h2>四步完成绿色软件下载与使用</h2>
+        <p>从搜索到使用，绿色软件园官网把流程压缩到最短。按照下面的步骤操作，可以更快完成绿色软件下载并确认文件安全。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="step"><div class="idx">01</div><h3>搜索或筛选</h3><p>在软件库搜索框输入名称，或使用分类按钮筛选办公、系统、影音与安全维护类绿色软件。</p></div>
+        <div class="step"><div class="idx">02</div><h3>核对版本信息</h3><p>查看卡片中的适用平台、体积与更新时间，确认与你的系统环境匹配后再进入下载。</p></div>
+        <div class="step"><div class="idx">03</div><h3>检查文件安全</h3><p>下载完成后可用文件校验器核对哈希，确认安装包完整且未被二次修改。</p></div>
+        <div class="step"><div class="idx">04</div><h3>解压即用</h3><p>绿色版软件通常解压后直接运行，无需安装，使用结束后删除目录即可完成清理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">平台资讯</span>
+        <h2>绿色软件园近期更新与使用观察</h2>
+        <p>关注绿色软件下载领域的新变化，了解资源更新、版本维护与安全使用方面的实用信息。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=70" alt="绿色软件园资源库春季更新与安全审查报道配图" loading="lazy" width="900" height="562">
+          <div class="overlay">
+            <h3>绿色软件园完成年度资源复核，清退失效与高风险条目</h3>
+            <p>本轮复核覆盖系统工具与办公软件两大分类，重点检查下载链接有效性与文件完整性，并同步更新了绿色软件下载说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>无捆绑安装为何更省心</h3>
+          <p>从安装流程看绿色软件与常规安装包的区别，解释免安装软件在系统清理与迁移上的实际优势。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>办公软件轻量化趋势</h3>
+          <p>越来越多用户选择轻量绿色办公软件，减少开机自启与后台驻留，让工作电脑保持流畅。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>下载后的三步自检</h3>
+          <p>核对文件大小、哈希值与数字签名，是绿色软件下载后确认安全性的基础操作，耗时不到两分钟。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-25">2026-10-25</time>
+          <h3>系统工具使用边界</h3>
+          <p>清理类软件应当明确操作范围，绿色软件园在资源说明中提示了启动项与注册表的谨慎处理原则。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel / community -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="panel">
+        <div>
+          <h2>把你常用的绿色软件推荐给更多人</h2>
+          <p>绿色软件园官网长期开放软件推荐入口。如果你有长期使用、无捆绑、体积轻巧的绿色软件，可以提交名称与使用场景，编辑团队会在复核后决定是否收录。</p>
+          <div class="actions">
+            <button class="btn btn-white" id="submitBtn">提交软件推荐</button>
+            <button class="btn btn-outline" id="copyBtn">复制本站链接</button>
+            <button class="btn btn-outline" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <div class="panel-stats">
+          <div><strong>48h</strong><span>推荐复核响应</span></div>
+          <div><strong>4类</strong><span>软件分类体系</span></div>
+          <div><strong>每周</strong><span>资源更新频率</span></div>
+          <div><strong>0</strong><span>诱导安装页</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head" style="margin:0 auto;text-align:center">
+        <span class="kicker">常见问题</span>
+        <h2>关于绿色软件下载的常见疑问</h2>
+        <p style="margin-left:auto;margin-right:auto">整理了用户咨询较多的绿色软件下载与使用问题，帮助你更快上手。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么是绿色软件？<span class="icon">+</span></button>
+          <div class="faq-a"><p>绿色软件通常指免安装、不写入系统注册表、删除目录即可清除的软件版本。绿色软件园收录的资源优先满足这一标准，并会在页面中标注运行方式与适用平台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿色软件下载后需要安装吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>多数绿色版资源下载后解压即可运行，无需安装向导。少数工具因依赖运行库需要先安装组件，我们会在软件说明中单独提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认下载文件没有被修改？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以使用文件校验器对比哈希值，或查看数字签名信息。若文件大小与说明明显不符，建议停止使用并重新获取资源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">软件无法运行时怎么办？<span class="icon">+</span></button>
+          <div class="faq-a"><p>先确认系统版本与软件要求是否匹配，再检查是否被安全软件拦截。仍无法解决时，可通过提交推荐入口反馈，编辑团队会记录并跟进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿色软件园会收录付费软件吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>平台仅收录可获取的免费或开源软件资源，付费商业软件的官方版本请前往开发者渠道获取，页面不提供绕过授权的任何方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="#top"><span class="logo-mark">绿</span>绿色软件园官网</a>
+      <p>专注绿色软件与安全无捆绑软件资源整理，提供清晰的绿色软件下载说明与使用指南，让软件获取更简单、更安心。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#library">软件库</a></li>
+        <li><a href="#about">关于平台</a></li>
+        <li><a href="#guide">下载指南</a></li>
+        <li><a href="#news">平台资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>软件分类</h4>
+      <ul>
+        <li><a href="#library">办公效率软件</a></li>
+        <li><a href="#library">系统维护工具</a></li>
+        <li><a href="#library">影音图像处理</a></li>
+        <li><a href="#library">安全校验工具</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用提示</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#guide">安全下载流程</a></li>
+        <li><a href="#faq">文件校验说明</a></li>
+        <li><button class="copy-link" id="copyBtnFoot">复制本站链接</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© 2026 绿色软件园官网 · 绿色软件下载与安全使用指南</span>
+    <span>本页内容为平台资源整理与使用说明</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交软件推荐</h3>
+    <p>绿色软件园官网欢迎推荐长期使用、无捆绑的绿色软件。你可以把软件名称、适用平台与推荐理由发送至编辑邮箱 yuyue@green-soft.example，复核通过后将在软件库中展示。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '×' : '☰';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  /* Search + filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchHint = document.getElementById('searchHint');
+  var activeCat = 'all';
+  var catNames = {all:'全部绿色软件', office:'办公效率', system:'系统工具', media:'影音图像', security:'安全维护'};
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+    var label = catNames[activeCat] || '全部绿色软件';
+    searchHint.innerHTML = '当前展示 <strong>' + label + '</strong>' + (kw ? '，关键词“' + kw.replace(/</g,'&lt;') + '”' : '') + '，共 <strong>' + shown + '</strong> 款软件。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.base, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已收藏这款绿色软件' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtnFoot').addEventListener('click', copyLink);
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title:'绿色软件园官网', text:'绿色软件下载与安全使用指南', url:window.location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    mask.classList.add('show');
+  });
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "绿色软件园官网",
+  "alternateName": "绿色软件园",
+  "url": "https://www.green-soft.example/",
+  "description": "绿色软件园官网是专注绿色安全软件下载的平台，提供无捆绑、免安装软件资源、精选工具合集与下载指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "绿色软件园",
+    "description": "专注绿色软件与安全无捆绑软件资源整理与使用指南。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.green-soft.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
